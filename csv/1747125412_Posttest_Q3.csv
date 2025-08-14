@@ -1,0 +1,5 @@
+Booking_ID,Customer_Name,Customer_Contact,Room_No,Room_Type,Room_Price,Payment_ID,Payment_Mode
+B001,"Alice Johnson",555-1234,101,Single,50,P001,"Credit Card"
+B002,"Bob White",555-5678,102,Double,75,P002,Cash
+B003,"Charlie Brown",555-3456,103,Suite,120,P003,"Credit Card"
+B004,"Diana Prince",555-6789,104,Double,75,P004,"Debit Card"

@@ -1,0 +1,4 @@
+order_id,customer_id,customer_name,product_id,product_name,quantity,order_date
+001,C001,"John Doe",P100,Pen,10,2023-04-01
+002,C002,"Jane Smith",P101,Notebook,5,2023-04-02
+003,C001,"John Doe",P102,Eraser,2,2023-04-03

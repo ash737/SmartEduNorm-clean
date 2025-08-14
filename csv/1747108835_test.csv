@@ -1,0 +1,11 @@
+Product,Category,Price,Stock
+Laptop,Electronics,1200,50
+Mouse,Electronics,25,100
+T-Shirt,Apparel,20,200
+Jeans,Apparel,60,150
+"Coffee Maker",Appliances,80,30
+Blender,Appliances,50,60
+Notebook,Stationery,5,500
+Pen,Stationery,1,1000
+Book,Books,15,120
+Ebook,Books,10,Unlimited

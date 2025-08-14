@@ -1,0 +1,8 @@
+student_id,student_name,courses_registered,grades
+S001,Ali,Math,A
+S001,Ali,Physics,B+
+S001,Ali,Chemistry,A-
+S002,Siti,Biology,B
+S002,Siti,Chemistry,B+
+S003,John,Math,A-
+S003,John,English,A

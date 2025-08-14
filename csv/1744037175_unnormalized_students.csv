@@ -1,0 +1,4 @@
+student_id,student_name,courses_registered,grades
+S001,Ali,"Math, Physics, Chemistry","A, B+, A-"
+S002,Siti,"Biology, Chemistry","B, B+"
+S003,John,"Math, English","A-, A"

@@ -1,0 +1,8 @@
+Booking_ID,Customer_Name,Customer_Contact,Room_No,Room_Type,Room_Price,Payment_ID,Payment_Mode
+B001,Alice,6033321123,101,Single,50,P001,"Credit Card"
+B002,"Bob ",6013899873,102,Double,75,P002,Cash
+B003,Charlie,6033323456,103,Suite,120,P003,"Credit Card"
+B004,Diana,6044222312,104,Double,125,P004,"Debit Card"
+B005,Johnson,6031318876,105,Double,100,P005,Cash
+B006,Brown,6012344457,106,Suite,220,P006,"Credit Card"
+B007,Prince,6015727334,107,Double,200,P007,"Debit Card"

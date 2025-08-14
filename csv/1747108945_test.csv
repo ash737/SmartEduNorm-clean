@@ -1,0 +1,10 @@
+OrderID,CustomerID,CustomerName,OrderDate,ProductID,ProductName,Quantity,UnitPrice,City,ZipCode
+101,C001,"Alice Smith",2025-05-10,P01,Laptop,1,1200,"New York",10001
+101,C001,"Alice Smith",2025-05-10,P02,Mouse,2,25,"New York",10001
+102,C002,"Bob Johnson",2025-05-10,P03,T-Shirt,3,20,London,"SW1A 0AA"
+103,C001,"Alice Smith",2025-05-11,P01,Laptop,1,1200,"New York",10001
+103,C001,"Alice Smith",2025-05-11,P04,Jeans,1,60,"New York",10001
+104,C003,"Charlie Brown",2025-05-11,P05,"Coffee Maker",1,80,Paris,75001
+104,C003,"Charlie Brown",2025-05-11,P06,Blender,1,50,Paris,75001
+105,C002,"Bob Johnson",2025-05-12,P07,Notebook,5,5,London,"SW1A 0AA"
+105,C002,"Bob Johnson",2025-05-12,P08,Pen,10,1,London,"SW1A 0AA"

@@ -1,0 +1,8 @@
+CustomerID,CustomerPhone,CustomerName,ProductID,ProductName,Price,SellerID,SellerName
+C001,6011192333,"Alice Smith",P101,Laptop,1200,S001,Ahmad
+C002,6023192176,"Bob Johnson",P102,Smartphone,800,S001,Ahmad
+C003,6014321443,"Alice Smith",P103,Tablet,600,S002,Sami
+C004,6098755176,"Bob Johnson",P104,Laptop,2000,S003,John
+C002,6023192176,"Bob Johnson",P103,Tablet,600,S002,Sami
+C003,6014321443,"Alice Smith",P102,Smartphone,800,S001,Ahmad
+C004,6098755176,"Bob Johnson",P101,Laptop,1200,S001,Ahmad

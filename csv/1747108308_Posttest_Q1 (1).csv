@@ -1,0 +1,4 @@
+OrderID,CustomerName,ProductID,ProductName,Price,SalesRepName,SalesRepRegion,CusID
+1001,"Alice Smith",P101,Laptop,1200,"John Doe",East,C001
+1002,"Bob Johnson",P102,Smartphone,800,"Jane Roe",West,C002
+1003,"Alice Smith",P103,Tablet,600,"John Doe",East,C003

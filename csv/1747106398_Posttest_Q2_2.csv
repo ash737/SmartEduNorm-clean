@@ -1,0 +1,4 @@
+RentalID,CustomerID,CustomerName,CustomerGender,CarID,CarModel,BranchName,BranchLocation
+5001,1,"Alice Smith",F,C101,"Toyota Camry","Central Branch",Downtown
+5002,2,"Bob Johnson",M,C102,"Honda Accord","East Branch",Uptown
+5003,1,"Alice Smith",F,C103,"Nissan Altima","Central Branch",Downtown

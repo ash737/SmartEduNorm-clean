@@ -1,0 +1,6 @@
+orderID,orderDate,Customer ID,Customer Name,Customer Address,Product ID,Product Description,Product Finish,Product Standard Price,Ordered Quantity
+1006,10/24/2015,2,VF,PLANO TX,7,DT,NAT ASH,800,2
+1006,10/24/2015,2,VF,PLANO TX,5,WD,CHER,300,2
+1006,10/24/2015,2,VF,PLANO TX,4,EC,NAT,650,1
+1007,10/25/2015,6,FG,B CO,11,4D,OAK,500,4
+1007,10/25/2015,6,FG,B CO,4,EC,NAT,650,3

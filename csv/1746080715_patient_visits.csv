@@ -1,0 +1,4 @@
+visit_id,patient_id,patient_name,doctor_id,doctor_name,doctor_specialty,visit_date
+V001,P001,Alice,D001,"Dr. Brown",Cardiology,2023-03-10
+V002,P002,Bob,D002,"Dr. Green",Neurology,2023-03-12
+V003,P001,Alice,D001,"Dr. Brown",Cardiology,2023-03-15

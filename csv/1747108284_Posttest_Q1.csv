@@ -1,0 +1,4 @@
+OrderID,CustomerID,CustomerName,ProductID,ProductName,Price,SalesRepName,SalesRepRegion
+1001,C001,"Alice Smith",P101,Laptop,1200,"John Doe",East
+1002,C002,"Bob Johnson",P102,Smartphone,800,"Jane Roe",West
+1003,C003,"Alice Smith",P103,Tablet,600,"John Doe",East
